@@ -50,7 +50,7 @@ BOT_TOKEN = "8603249647:AAH07nonukCkLPmCF76JQ7Y0IuVK9lkIU4M"      # <-- BotFathe
 
 ADMIN_IDS = {8244241281, 5574675470}
 
-API_BASE = "https://music-api-2-production-1d61.up.railway.app"
+API_BASE = "https://knox-music-core.vercel.app/"
 
 OWNER_USERNAME = "@thehiddenreserve"
 
